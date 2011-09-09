@@ -1,6 +1,6 @@
 #summary Get ufwman source
 
-==ufwman code is now hosted at [https://github.com/baudm/ufwman GitHub]==
+==The source code is now hosted at [https://github.com/baudm/ufwman GitHub]==
 Clone a local copy using the git protocol:
 {{{
 git clone git://github.com/baudm/ufw-frontends.git
